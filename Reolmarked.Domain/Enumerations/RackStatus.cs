@@ -6,7 +6,10 @@ using System.Threading.Tasks;
 
 namespace Reolmarked.Domain.Enumerations
 {
-    internal class RackStatus
+    public enum RackStatus
     {
+        Available = 0,
+        Occupied = 1,
+        Other = 2,
     }
 }

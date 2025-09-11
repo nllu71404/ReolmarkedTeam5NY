@@ -6,7 +6,9 @@ using System.Threading.Tasks;
 
 namespace Reolmarked.Domain.Enumerations
 {
-    internal class RackType
+    public enum RackType
     {
+        RackWithShelves = 0,
+        RackWithHangers = 1,
     }
 }
